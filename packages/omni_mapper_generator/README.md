@@ -30,6 +30,15 @@ dev_dependencies:
 - **List generation** — batch-map iterables automatically
 - **In-place updates** — mutate existing objects without creating new ones
 - **Multi-mapper** — map a single class to multiple targets with `@OmniMappers`
+- **`@OmniField` Annotation** — fine-grained field-level configuration directly on class properties
+- **Multiple Sources Mapping** — combine multiple source objects into a single target object
+- **Polymorphic Mapping** — handle subclasses and inheritance dynamically (`@SubclassMapping`)
+- **Dependency Injection & Composition** — reference existing injectable mappers (`uses: [OtherMapper]`)
+- **Custom Field Expressions** — pure Dart code passed as a string (`MappingRule.custom`)
+- **Full Freezed/BuiltValue Compatibility** — flawless support for Factory Constructors
+- **Automatic Enum Mapping** — map enums by matching names automatically
+- **Deep Auto-Flattening** — map nested objects automatically
+- **Strict Mode & IgnoreIfNull** — enforce complete mappings and support PATCH-like object updates
 
 ## Usage
 

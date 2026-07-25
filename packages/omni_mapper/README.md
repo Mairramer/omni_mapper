@@ -231,6 +231,86 @@ class UserModel {
 )
 ```
 
+### Polymorphic Mapping (`@SubclassMapping`)
+
+Handle subclasses and inheritance dynamically based on the runtime type of the source object:
+
+```dart
+@OmniMapper(
+  target: BaseEntity,
+  subclasses: [
+    SubclassMapping(source: AdminModel, target: AdminEntity),
+    SubclassMapping(source: GuestModel, target: GuestEntity),
+  ]
+)
+class BaseModel { ... }
+```
+
+### Dependency Injection & Composition (`uses`)
+
+Reference existing mappers to handle complex nested fields automatically. The generated implementation will ask for these mappers in its constructor:
+
+```dart
+@OmniMapper()
+abstract class AddressMapper {
+  AddressEntity toEntity(AddressModel model);
+}
+
+@OmniMapper(uses: [AddressMapper])
+abstract class UserMapper {
+  final AddressMapper addressMapper;
+  UserMapper(this.addressMapper);
+
+  UserEntity toEntity(UserModel model);
+}
+```
+
+### Custom Field Expressions (`MappingRule.custom`)
+
+Use pure Dart code for extreme flexibility when mapping fields:
+
+```dart
+@OmniMapper(
+  target: UserEntity,
+  mappings: [
+    MappingRule('fullName', custom: 'firstName + " " + lastName'),
+  ],
+)
+class UserModel { ... }
+```
+
+### Multiple Sources Mapping
+
+Combine multiple source objects into a single target object by defining a centralized mapper:
+
+```dart
+@OmniMapper()
+abstract class UserProfileMapper {
+  UserProfile toProfile(User user, Address address);
+}
+```
+
+### Automatic Enum Mapping
+
+Enums are mapped automatically if their values match by name. No additional configuration is required.
+
+### Deep Auto-Flattening
+
+Nested objects are automatically flattened if the target fields match the nested structure (e.g., `source.user.address.street` maps to `target.street`).
+
+### Strict Mode & IgnoreIfNull
+
+Enforce complete mappings and support PATCH-like updates:
+
+```dart
+@OmniMapper(
+  target: UserEntity,
+  strictMode: true, // Throws an error if any target field is unmapped
+  ignoreIfNull: true, // Null source fields won't overwrite target fields (useful for updates)
+)
+class UserModel { ... }
+```
+
 ## Recommended `build.yaml`
 
 To suppress lint warnings on generated files, add this to your project's `build.yaml`:

@@ -79,6 +79,15 @@ final entity = model.toEntity(); // Automatically mapped!
 - ✅ **Multi-mapper** — map a single class to multiple targets with `@OmniMappers`
 - ✅ **Abstract class mapper** — centralized mapper pattern
 - ✅ **Works alongside `json_serializable`** — zero conflicts
+- ✅ **`@OmniField` Annotation** — fine-grained field-level configuration directly on class properties
+- ✅ **Multiple Sources Mapping** — combine multiple source objects into a single target object
+- ✅ **Polymorphic Mapping** — handle subclasses and inheritance dynamically (`@SubclassMapping`)
+- ✅ **Dependency Injection & Composition** — reference existing injectable mappers (`uses: [OtherMapper]`)
+- ✅ **Custom Field Expressions** — pure Dart code passed as a string (`MappingRule.custom`)
+- ✅ **Full Freezed/BuiltValue Compatibility** — flawless support for Factory Constructors
+- ✅ **Automatic Enum Mapping** — map enums by matching names automatically
+- ✅ **Deep Auto-Flattening** — map nested objects automatically
+- ✅ **Strict Mode & IgnoreIfNull** — enforce complete mappings and support PATCH-like object updates
 
 For detailed documentation and advanced usage, see the [`omni_mapper` package README](./packages/omni_mapper/README.md).
 
@@ -86,14 +95,8 @@ For detailed documentation and advanced usage, see the [`omni_mapper` package RE
 
 To make OmniMapper the ultimate solution for the Dart/Flutter ecosystem (similar to MapStruct/AutoMapper), we are focusing on the following features:
 
-- [x] **Multiple Sources Mapping:** Combine multiple source objects into a single target object.
-- [x] **Full Freezed/BuiltValue Compatibility:** Flawless support for Factory Constructors.
 - [ ] **Context Passing (`@Context`):** Pass dependencies/state down the mapping tree.
-- [x] **Polymorphic Mapping:** Handle subclasses and inheritance dynamically (`@SubclassMapping`).
-- [x] **Utilizing other Mappers:** Reference existing injectable mappers (`uses: [OtherMapper]`).
 - [ ] **Collection Update Strategies:** Option to `clear()` and `addAll()` instead of replacing the list reference.
-- [x] **Custom Field Expressions:** Pure Dart code passed as a string for extreme flexibility.
-- [x] **`@OmniField` Annotation:** A dedicated annotation for renaming fields to simplify the `fieldMaps` approach and support bidirectional mapping logic.
 
 ## Contributing
 
