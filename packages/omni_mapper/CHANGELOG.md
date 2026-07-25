@@ -1,3 +1,7 @@
+## 0.5.2
+
+* Updates the README with detailed examples for all advanced features.
+
 ## 0.5.1
 
 * Bumps `omni_mapper` to `0.5.1`.
