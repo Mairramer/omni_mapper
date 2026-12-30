@@ -1,5 +1,7 @@
 ## Unreleased
 
+* Updates minimum Dart SDK constraint to `>=3.13.0 <4.0.0`.
+* Adds test coverage for Dart 3.12 private named parameters and Dart 3.13 primary constructors.
 * Fixes `MapperConfig.generateUpdateMethod` default value from `true` to `false` to match `@OmniMapper`.
 * Refactors `MappingBodyBuilder` into cohesive helper classes (`_SourceFieldResolver`, `_TypeMappingResolver`) without changing generated output.
 

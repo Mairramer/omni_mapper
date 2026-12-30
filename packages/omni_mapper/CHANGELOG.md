@@ -1,3 +1,7 @@
+## Unreleased
+
+* Updates minimum Dart SDK constraint to `>=3.13.0 <4.0.0`.
+
 ## 1.0.0
 
 * **BREAKING**: Removes deprecated `ignoreFields` and `defaultValues` parameters from `@OmniMapper`. Use `mappings` with `MappingRule` or field-level `@OmniField` instead.

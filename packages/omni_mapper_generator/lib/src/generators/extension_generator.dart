@@ -187,11 +187,7 @@ class ExtensionGenerator {
               methodName: 'update${sourceClass.name}',
               fieldMaps: reverseFieldMaps,
               ignoreFields: reverseIgnoreFields,
-              defaultValues:
-                  <
-                    String,
-                    DefaultValueConfig
-                  >{}, // Reverse mappings don't automatically mirror default values
+              defaultValues: <String, DefaultValueConfig>{}, // Reverse mappings don't automatically mirror default values
               ignoreIfNull: config.ignoreIfNull,
             ),
           );

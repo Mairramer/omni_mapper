@@ -13,6 +13,7 @@ Future<void> main() async {
     'uses_inputs.dart',
     'default_values_inputs.dart',
     'omni_field_inputs.dart',
+    'modern_dart_inputs.dart',
   ];
 
   for (final file in testFiles) {
