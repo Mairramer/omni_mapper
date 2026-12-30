@@ -48,10 +48,10 @@ For detailed usage instructions and examples, please refer to the [`omni_mapper`
 
 ```bash
 # One-time build
-dart run build_runner build -d
+dart run build_runner build
 
 # Watch mode
-dart run build_runner watch -d
+dart run build_runner watch
 ```
 
 ## License

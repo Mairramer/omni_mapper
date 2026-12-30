@@ -57,7 +57,7 @@ class UserModel {
 ### 2. Run the generator
 
 ```bash
-dart run build_runner build -d
+dart run build_runner build
 ```
 
 ### 3. Use the generated code

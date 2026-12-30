@@ -10,4 +10,4 @@ workspace:
   - packages/omni_mapper_generator/example
   - packages/example
 dev_dependencies:
-  lints: ^3.0.0
+  lints: ^6.1.0

@@ -53,7 +53,7 @@ class UserModel {
 ### 2. Run the generator
 
 ```bash
-dart run build_runner build -d
+dart run build_runner build
 ```
 
 ### 3. Use the generated code
@@ -319,10 +319,10 @@ OmniMapper generates dedicated `.omni_mapper.dart` part files via `PartBuilder` 
 
 ```bash
 # One-time build
-dart run build_runner build -d
+dart run build_runner build
 
 # Watch mode (rebuilds on file changes)
-dart run build_runner watch -d
+dart run build_runner watch
 ```
 
 ## Contributing

@@ -1,5 +1,7 @@
 ## Unreleased
 
+* Expands `build` dependency constraint to `>=4.0.0 <6.0.0` to support `build 5.0.0` and `build_runner 2.17.x`.
+* Removes deprecated `-d` flag from `build_runner` commands in READMEs.
 * Updates minimum Dart SDK constraint to `>=3.13.0 <4.0.0`.
 * Adds test coverage for Dart 3.12 private named parameters and Dart 3.13 primary constructors.
 * Fixes `MapperConfig.generateUpdateMethod` default value from `true` to `false` to match `@OmniMapper`.
