@@ -15,11 +15,11 @@ Add the following to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  omni_mapper: ^0.1.0
+  omni_mapper: ^0.5.2
 
 dev_dependencies:
   build_runner: ^2.4.0
-  omni_mapper_generator: ^0.1.0
+  omni_mapper_generator: ^0.5.2
 ```
 
 Then run:

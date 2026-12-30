@@ -1,3 +1,4 @@
+/// Annotations and interfaces for the `omni_mapper` code generator.
 library;
 
 export 'src/mapping_rule.dart';

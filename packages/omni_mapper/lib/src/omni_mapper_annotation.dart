@@ -155,6 +155,7 @@ class OmniMapper {
   /// when encountering a type mismatch that is handled by one of those mappers.
   final List<Type> uses;
 
+  /// Creates an [OmniMapper] annotation.
   const OmniMapper({
     this.target,
     this.from,
@@ -205,6 +206,9 @@ class OmniMapper {
 ///
 ///  * [OmniMapper], the annotation used to configure a single mapping.
 class OmniMappers {
+  /// The list of [OmniMapper] configurations to apply to the annotated class.
   final List<OmniMapper> mappers;
+
+  /// Creates an [OmniMappers] annotation.
   const OmniMappers(this.mappers);
 }
