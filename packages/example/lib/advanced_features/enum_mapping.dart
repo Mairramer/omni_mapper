@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'enum_mapping.g.dart';
+part 'enum_mapping.omni_mapper.dart';
 
 enum UserRole { admin, editor, viewer }
 

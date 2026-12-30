@@ -15,11 +15,11 @@ Add the following to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  omni_mapper: ^0.5.2
+  omni_mapper: ^1.0.0
 
 dev_dependencies:
   build_runner: ^2.4.0
-  omni_mapper_generator: ^0.5.2
+  omni_mapper_generator: ^1.0.0
 ```
 
 Then run:
@@ -34,7 +34,7 @@ dart pub get
 ```dart
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'user_model.g.dart';
+part 'user_model.omni_mapper.dart';
 
 class UserEntity {
   final int id;
@@ -311,20 +311,9 @@ Enforce complete mappings and support PATCH-like updates:
 class UserModel { ... }
 ```
 
-## Recommended `build.yaml`
+## Generated Files
 
-To suppress lint warnings on generated files, add this to your project's `build.yaml`:
-
-```yaml
-targets:
-  $default:
-    builders:
-      source_gen|combining_builder:
-        options:
-          ignore_for_file:
-            - type=lint
-            - coverage:ignore-file
-```
+OmniMapper generates dedicated `.omni_mapper.dart` part files via `PartBuilder` so it never collides with `.g.dart` files produced by `json_serializable`, `freezed`, or other `source_gen` builders. Generated files already include `// ignore_for_file: type=lint` and `// coverage:ignore-file` headers out of the box.
 
 ## Running the Generator
 

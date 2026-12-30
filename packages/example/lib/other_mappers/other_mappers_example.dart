@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'other_mappers_example.g.dart';
+part 'other_mappers_example.omni_mapper.dart';
 
 // --- Models ---
 

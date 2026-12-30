@@ -65,34 +65,6 @@ class OmniMapper {
   /// Defaults to 'toEntity'.
   final String methodName;
 
-  /// A list of field names to ignore during mapping.
-  ///
-  /// See also:
-  ///
-  ///  * [MappingRule.ignore], which can also be used to ignore fields.
-  @Deprecated(
-    'Use mappings with MappingRule instead or field level @OmniField(ignore: true). '
-    'Deprecated to unify mapping configurations into a single declarative list. '
-    'This feature was deprecated after v0.4.0.',
-  )
-  final List<String> ignoreFields;
-
-  /// Default values for target fields that are missing in the source.
-  ///
-  /// The values in this map must be valid Dart code snippets, such as `'true'`
-  /// or `'"active"'`.
-  ///
-  /// See also:
-  ///
-  ///  * [MappingRule.defaultValue], which provides an alternative way to specify
-  ///    default values.
-  @Deprecated(
-    'Use mappings with MappingRule instead or field level @OmniField(defaultValue: ...). '
-    'Deprecated to unify mapping configurations into a single declarative list. '
-    'This feature was deprecated after v0.4.0.',
-  )
-  final Map<String, Object?> defaultValues;
-
   /// A list of [OmniConverter] types used to handle type mismatches.
   ///
   /// The generator automatically applies these converters when the source and
@@ -160,18 +132,6 @@ class OmniMapper {
     this.target,
     this.from,
     this.methodName = 'toEntity',
-    @Deprecated(
-      'Use mappings with MappingRule instead or field level @OmniField(ignore: true). '
-      'Deprecated to unify mapping configurations into a single declarative list. '
-      'This feature was deprecated after v0.4.0.',
-    )
-    this.ignoreFields = const [],
-    @Deprecated(
-      'Use mappings with MappingRule instead or field level @OmniField(defaultValue: ...). '
-      'Deprecated to unify mapping configurations into a single declarative list. '
-      'This feature was deprecated after v0.4.0.',
-    )
-    this.defaultValues = const {},
     this.converters = const [],
     this.generateListMapper = true,
     this.generateUpdateMethod = false,

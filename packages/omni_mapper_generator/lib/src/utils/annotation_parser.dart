@@ -118,32 +118,8 @@ class AnnotationParser {
     ClassElement? classElement,
   }) {
     final ignoreFields = <String>[];
-    final ignoreFieldsList = annotation.peek('ignoreFields')?.listValue;
-    if (ignoreFieldsList != null) {
-      for (final item in ignoreFieldsList) {
-        final val = item.toStringValue();
-        if (val != null) {
-          ignoreFields.add(val);
-        }
-      }
-    }
-
     final fieldMaps = <String, String>{};
-
-    final defaultValuesObj = annotation.peek('defaultValues')?.mapValue;
     final defaultValues = <String, DefaultValueConfig>{};
-    if (defaultValuesObj != null) {
-      for (final entry in defaultValuesObj.entries) {
-        final key = entry.key?.toStringValue();
-        final value = entry.value;
-        if (key != null && value != null) {
-          final parsed = _parseValue(value);
-          if (parsed != null && parsed != 'null') {
-            defaultValues[key] = DefaultValueConfig(parsed, value.type);
-          }
-        }
-      }
-    }
     final customMappings = <String, String>{};
     final mappingsList = annotation.peek('mappings')?.listValue;
     if (mappingsList != null) {

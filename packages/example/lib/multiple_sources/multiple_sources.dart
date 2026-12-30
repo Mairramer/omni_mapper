@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'multiple_sources.g.dart';
+part 'multiple_sources.omni_mapper.dart';
 
 class User {
   final String id;

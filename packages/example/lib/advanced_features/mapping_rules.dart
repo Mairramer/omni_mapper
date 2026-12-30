@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'mapping_rules.g.dart';
+part 'mapping_rules.omni_mapper.dart';
 
 class TargetRule {
   final String fullName;

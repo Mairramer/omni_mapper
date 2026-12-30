@@ -9,14 +9,6 @@ builders:
     target: ":omni_mapper_generator"
     import: "package:omni_mapper_generator/omni_mapper_generator.dart"
     builder_factories: ["mapperBuilder"]
-    build_extensions: { ".dart": [".mapper.g.part"] }
+    build_extensions: { ".dart": [".omni_mapper.dart"] }
     auto_apply: dependents
-    build_to: cache
-    applies_builders: ["source_gen|combining_builder"]
-
-global_options:
-  source_gen|combining_builder:
-    options:
-      ignore_for_file:
-        - type=lint
-        - coverage:ignore-file
+    build_to: source

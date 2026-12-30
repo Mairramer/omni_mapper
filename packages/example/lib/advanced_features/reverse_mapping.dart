@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'reverse_mapping.g.dart';
+part 'reverse_mapping.omni_mapper.dart';
 
 class DtoModel {
   final String id;

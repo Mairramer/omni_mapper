@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'strict_validation.g.dart';
+part 'strict_validation.omni_mapper.dart';
 
 class StrictUserEntity {
   final int id;

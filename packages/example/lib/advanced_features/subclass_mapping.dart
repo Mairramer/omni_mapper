@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'subclass_mapping.g.dart';
+part 'subclass_mapping.omni_mapper.dart';
 
 // -----------------------------------------------------------------------------
 // Source Entities

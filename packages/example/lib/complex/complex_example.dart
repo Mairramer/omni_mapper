@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'complex_example.g.dart';
+part 'complex_example.omni_mapper.dart';
 
 // ============================================================================
 // A COMPREHENSIVE OMNI_MAPPER EXAMPLE

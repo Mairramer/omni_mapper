@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'auto_flattening.g.dart';
+part 'auto_flattening.omni_mapper.dart';
 
 class FlattenTarget {
   final String? userAddressCityName;

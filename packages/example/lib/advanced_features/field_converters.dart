@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'field_converters.g.dart';
+part 'field_converters.omni_mapper.dart';
 
 class AdvancedEntity {
   final int id;

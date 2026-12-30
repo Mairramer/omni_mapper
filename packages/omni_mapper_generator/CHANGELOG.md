@@ -1,3 +1,9 @@
+## 1.0.0
+
+* **BREAKING**: Switches from `SharedPartBuilder` (`.g.dart`) to `PartBuilder` generating dedicated `.omni_mapper.dart` part files so generated code never collides with or alters `source_gen|combining_builder`.
+* **BREAKING**: Removes parsing of deprecated `ignoreFields` and `defaultValues` parameters from `@OmniMapper`.
+* Removes `global_options` override from `build.yaml` and includes `ignore_for_file: type=lint` and `coverage:ignore-file` directly in the generated file header.
+
 ## 0.5.2
 
 * Updates the README with detailed examples for all advanced features.

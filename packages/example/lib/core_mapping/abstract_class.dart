@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'abstract_class.g.dart';
+part 'abstract_class.omni_mapper.dart';
 
 class EntityA {
   final int id;

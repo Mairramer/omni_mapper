@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'ignore_if_null.g.dart';
+part 'ignore_if_null.omni_mapper.dart';
 
 class PatchUserEntity {
   int? id;

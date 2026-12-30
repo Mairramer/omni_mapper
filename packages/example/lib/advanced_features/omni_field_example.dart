@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'omni_field_example.g.dart';
+part 'omni_field_example.omni_mapper.dart';
 
 /// Scenario 1: Using @OmniField on a Source class
 ///

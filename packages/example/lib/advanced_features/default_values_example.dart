@@ -1,6 +1,6 @@
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'default_values_example.g.dart';
+part 'default_values_example.omni_mapper.dart';
 
 enum DeviceType { ios, android, web }
 

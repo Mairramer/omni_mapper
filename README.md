@@ -24,11 +24,11 @@ Add the following to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  omni_mapper: ^0.5.2
+  omni_mapper: ^1.0.0
 
 dev_dependencies:
   build_runner: ^2.4.0
-  omni_mapper_generator: ^0.5.2
+  omni_mapper_generator: ^1.0.0
 ```
 
 ## Quick Start
@@ -38,7 +38,7 @@ dev_dependencies:
 ```dart
 import 'package:omni_mapper/omni_mapper.dart';
 
-part 'user_model.g.dart';
+part 'user_model.omni_mapper.dart';
 
 class UserEntity {
   final int id;

@@ -13,11 +13,11 @@ Add this package as a `dev_dependency` alongside `build_runner`, and add `omni_m
 
 ```yaml
 dependencies:
-  omni_mapper: ^0.5.2
+  omni_mapper: ^1.0.0
 
 dev_dependencies:
   build_runner: ^2.4.0
-  omni_mapper_generator: ^0.5.2
+  omni_mapper_generator: ^1.0.0
 ```
 
 ## Features

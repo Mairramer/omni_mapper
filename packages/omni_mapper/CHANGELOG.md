@@ -1,3 +1,9 @@
+## 1.0.0
+
+* **BREAKING**: Removes deprecated `ignoreFields` and `defaultValues` parameters from `@OmniMapper`. Use `mappings` with `MappingRule` or field-level `@OmniField` instead.
+* Updates documentation and generated part extension to `.omni_mapper.dart`.
+* Adds missing Dartdoc comments for the library export, `OmniMapper` constructor, and `OmniMappers`.
+
 ## 0.5.2
 
 * Updates the README with detailed examples for all advanced features.
