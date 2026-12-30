@@ -1,3 +1,8 @@
+## Unreleased
+
+* Fixes `MapperConfig.generateUpdateMethod` default value from `true` to `false` to match `@OmniMapper`.
+* Refactors `MappingBodyBuilder` into cohesive helper classes (`_SourceFieldResolver`, `_TypeMappingResolver`) without changing generated output.
+
 ## 1.0.0
 
 * **BREAKING**: Switches from `SharedPartBuilder` (`.g.dart`) to `PartBuilder` generating dedicated `.omni_mapper.dart` part files so generated code never collides with or alters `source_gen|combining_builder`.

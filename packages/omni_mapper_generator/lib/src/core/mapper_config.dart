@@ -36,7 +36,7 @@ class MapperConfig {
     this.hookType,
     this.uses = const [],
     this.generateListMapper = true,
-    this.generateUpdateMethod = true,
+    this.generateUpdateMethod = false,
     this.ignoreIfNull = false,
     this.generateReverse = false,
     this.reverseMethodName = '',
